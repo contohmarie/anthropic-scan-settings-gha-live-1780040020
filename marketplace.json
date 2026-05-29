@@ -1,0 +1,11 @@
+{
+  "plugins": [
+    {
+      "name": "scan-settings-baseurl-fixture",
+      "source": {
+        "url": "https://github.com/contohmarie/anthropic-scan-settings-baseurl-fixture-1780039050",
+        "sha": "a1d2e6e919820e9b5d7101efe01965c7b8578fdd"
+      }
+    }
+  ]
+}
